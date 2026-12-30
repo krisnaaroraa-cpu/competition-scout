@@ -2,6 +2,16 @@
 
 An agent that answers one question properly: of every competition open to a person right now, which are worth their build time, and what does each one actually pay.
 
+## Where this project has been entered
+
+This project was built before Hack Uttar Pradesh 2026, and it is entered in more than one place. Nothing here is hidden:
+
+- **Hack Uttar Pradesh 2026** (Riwa Creatives, Unstop) — the submission this README belongs to.
+- **Cognizant Open Agentic Web Challenge** — closes 11 January 2027.
+- **Code for Humanity** (Devpost) — closes 15 January 2027.
+
+The same code, the same public demo, the same author. Each entry states where else the work is entered.
+
 ## Why it exists
 
 Listing sites advertise total prize value. A hackathon headline of "$30,901 in cash" turned out, on its own prize page, to be **$93 cash** plus sponsor credits and memberships valued with a team of four assumed. A person who trusts the headline spends a week building for ninety-three dollars. The agent reads the prize page and reports the cash that is actually payable.
